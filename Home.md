@@ -20,4 +20,6 @@ It will patch whatever it can find, and will run `build.bat`
 
 `build.bat` will try to assemble the apk back, to sign it and install on the phone.
 
+Don't forget to run `adb logcat | grep "KEKW"` before you start the app.
+
 Have fun.
